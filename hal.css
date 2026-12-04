@@ -1,0 +1,8 @@
+.conttainer-card {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: nowrap ;
+    margin-top: 40px;
+}
