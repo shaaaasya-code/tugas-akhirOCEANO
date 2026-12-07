@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,100 +7,156 @@
     <link rel="stylesheet" href="tugas.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">     
     <style>
-        body {
-           background-image: url(back12.jpg);
-           background-size: cover;
-           background-position: center;
-           background-repeat: no-repeat;
-           background-attachment: fixed;
-           margin: 0;
-           padding: 0;
-
-        }
-         img {
-            width: 50px;
-            height: 50px;
-            margin-left: 30px;
-        }
-        .card {
-            width: 40x;
-            height: 350px;
-            box-shadow: 1px 1px 10px;
-            margin: auto;
-            margin-top: 200px;
-            color: rgb(18, 108, 211);
-            animation: FloatAnim 3s ease-in-out infinite;
-        }
-         @keyframes FloatAnim {
-         0%, 100% {
-         transform: translateY(0);
-         }
-         50% {
-         transform: translateY(-8px);
-        }
-        }
-
-        button {
-            background-color: rgb(98, 157, 235);
-            color: rgb(25, 106, 212);
-            width: 250px;
-            height: 35px;
-            border-radius: 9px;
-            padding-bottom: 35px;
-            text-align: center;
-    
-            
-        }
-
-        .login {
-            display: flex;
-            align-content: center;
-        }
-        h4{
-            padding-left: 20px;
-            
-        
-        }
-        h6{
-            text-align: center;
-            color:rgb(77, 116, 223);
-            font-family: 'Times New Roman', Times, serif;
-        }
-        .card-title{
-            margin-left: 10px;
-            margin-top: 10px;
-        }
-        h2{
-            font-family: 'Times New Roman', Times, serif;
-            color: rgb(15, 50, 146);
-        }
-        
-    </style>
+    body {
+    background-image: url(back12.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+img {
+    width: 50px;
+    height: 50px;
+    margin-left: 30px;
+}
+.card {
+    width: 18rem;
+    height: 350px;
+    box-shadow: 1px 1px 10px;
+    margin: auto;
+    margin-top: 200px;
+    color: rgb(18, 108, 211);
+    animation: FloatAnim 3s ease-in-out infinite;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+}
+    @keyframes FloatAnim {
+    0%, 100% {
+    transform: translateY(0);
+    }
+    50% {
+    transform: translateY(-8px);
+    }
+}
+button {
+    background-color: rgb(133, 200, 255);
+    color: rgb(255, 255, 255);
+    width: 250px;
+    height: 35px;
+    border-radius: 9px;
+    border: 1px solid rgba(18, 108, 211, 0.3);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1px;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 8px rgba(18, 108, 211, 0.2);
+}
+button:hover {
+    background-color: rgb(90, 175, 245);
+    transform: translateY(-2px);
+}
+.login {
+    display: flex;
+    align-items: center;
+    }
+h4{
+    padding-left: 20px;
+}
+h6{
+    text-align: center;
+    color:rgb(77, 116, 223);
+    font-family: 'Times New Roman', Times, serif;
+}
+.card-title{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(15, 50, 146);
+}
+input {
+    width: 240px;
+    height: 35px;
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(18, 108, 211, 0.4);
+    font-family: 'Times New Roman', Times, serif;
+    outline: none;
+}
+</style>
 </head>
-
 <body>
-    <div class="card" style="width: 18rem;">
-        <div class="card-body">
-            <div class="logo-header"></div>
-            <div class="login"><img src="logosmk.webp" style="color: rgb(116, 62, 62);">
-            <h2  class="card-title" style="color: rgb(10, 10, 10); font-style: oblique; font-size: xx-large ; ">SMK Altan</h2> 
-            </div>
-            <br> <br> 
-            <center>
-                <form>
-                    <input type="@gmail" placeholder="akun username">
-                    <br> <br>
-                    <input type="password" placeholder="kata sandi">
-                    <br> <br> <br>
-                    
-                </form>
-                   <a href="main.html"><button style="background-color: rgb(133, 200, 255); color: rgb(255, 255, 255);width: 250px;height: 35px; border-radius: 9px; margin: 1;">Masuk</button></a>
-            </center>
-        <br> <br> <br>
-        <h2 align="center">Oceano Group</h2>
-        <h6>1. 0911401620 - Mahesya Olivia A</h6>
-        <h6>2. 3091936893 - Tasya Bintang P</h6>
-        <h6>3. 3103890288 - Sabik Ilan Ilana</h6>
-        <h6>4. 0106427891 - Rifai Elga </h6>
+<div class="card" style="width: 18rem;">
+<div class="card-body">
+<div class="logo-header"></div>
+<div class="login"><img src="logosmk.webp" style="color: rgb(116, 62, 62);">
+<h2 class="card-title" style="color: rgb(10, 10, 10); font-style: oblique; font-size: xx-large;">SMK Altan</h2> 
+</div>
+<br> <br> 
+<center>
+<form onsubmit="return false;">
+<input type="text" id="usernameInput" placeholder="akun username">
+<br> <br>
+<div style="position: relative; width: 240px; margin: 0 auto;">
+<input type="password" id="passwordInput" placeholder="kata sandi" style="width: 100%;">
+<span onclick="togglePassword()" style="position: absolute; right: 10px; top: 7px; cursor: pointer; font-size: 14px; user-select: none;">👁️</span>
+</div>
+<br> <br>           
+<button type="button" onclick="cekLogin()">Masuk</button>
+</form>
+</center>
+</div>
+</div>
+<br> <br> <br>
+<h2 align="center">Oceano Group</h2>
+<h6>1. 0911401620 - Mahesya Olivia A</h6>
+<h6>2. 3091936893 - Tasya Bintang P</h6>
+<h6>3. 3103890288 - Sabik Ilan Ilana</h6>
+<h6>4. 0106427891 - Rifai Elga</h6>
+<script>
+function togglePassword() {
+var passInput = document.getElementById("passwordInput");
+if (passInput.type === "password") {
+passInput.type = "text";
+} else {
+passInput.type = "password";
+}
+}
+function cekLogin() {
+var user = document.getElementById("usernameInput").value.trim().toLowerCase();
+var pass = document.getElementById("passwordInput").value.trim();
+var daftarAkun = [
+{ nama: "mahesya olivia a", nim: "0911401620" },
+{ nama: "tasya bintang p", nim: "3091936893" },
+{ nama: "sabik ilan ilana", nim: "3103890288" },
+{ nama: "rifai elga", nim: "0106427891" }
+];
+var loginValid = false;
+for (var i = 0; i < daftarAkun.length; i++) {
+if (user === daftarAkun[i].nama && pass === daftarAkun[i].nim) {
+loginValid = true;
+break;
+}
+}
+if (loginValid) {
+alert("Login Berhasil! Selamat datang.");
+window.location.href = "main.html";
+} else {
+alert("Nama atau Password salah! Hanya nama dan NISN anggota Oceano Group di bawah yang bisa masuk.");
+}
+}
+</script>
 </body>
 </html>
