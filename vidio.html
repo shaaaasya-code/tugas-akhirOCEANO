@@ -1,73 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>simulasi vidio</title>
-        <style>
-            h2{
-                text-align: center;
-                padding-top: 70px;
-                font-family: 'Times New Roman';
-                color: rgb(39, 135, 199);
-                font-size: 30px;
-            }
-            b{
-                font-size: 70px;
-                font-family: 'Times New Roman';
-            }
-             body {
-                background-image: url(back12.jpg);
-                background-size: cover;
-                background-position: center;
-                background-repeat: no-repeat;
-                background-attachment: fixed;
-                margin: 0;
-                padding: 0;
-            }
-            p{
-                text-align: center;
-                font-size: 30px;
-                font-family: 'Times New Roman';
-                text-shadow: 1px 1px 10px;
-                color: rgb(119, 195, 245);
-
-            }
-            button{
-                background-color: rgb(20, 144, 226);
-                color: rgb(255, 255, 255);
-                width: 229px;
-                height: 48px;
-                border-radius: 17px;
-                margin-bottom: 15px;
-                margin-top: 30px;
-                font-family: 'Times New Roman', Times, serif;
-                font-size: 28px;
-                padding: auto;
-                margin-left: 49px;
-                margin-right: 49px;
-                box-shadow: 1px 1px 10px rgb(48, 164, 231);
-            }
-        </style>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-        </head>
-        <body>
-            <center>
-            <h2>Vidio Testing Jaringan Routing</h2>
-            <p> <b>OCEANO</b>  Group</p>
-            <p></p>
-            </center>
-            <video controls="controls" style="display: block; margin: 0 auto; width: 890px; height: 500px;">
-            <source src="videosimulasi (1) (1).mp4"type="video/mp4">
-            <br>
-            </video>
-            <div class="button">
-            <center>
-            <a href="halaman.html"><button>Group</button></a>
-            <a href="vidio.html"><button>Simulasi</button></a>
-            <a href="index.html"><button>Keluar</button></a>
-            </center>
-            </div>
-            </nav>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simulasi vidio</title>
+    <style>
+    h2 {
+        text-align: center;
+        padding-top: 70px;
+        font-family: 'Times New Roman', serif;
+        color: rgb(39, 135, 199);
+        font-size: 30px;
+        margin-bottom: 5px;
+        text-shadow: 0 2px 8px rgba(255, 255, 255, 0.8);
+    }
+    b {
+        font-size: 70px;
+        font-family: 'Times New Roman', serif;
+        color: rgb(39, 135, 199);
+    }
+    body {
+        background-image: url(back12.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        margin: 0;
+        padding: 0;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+    p {    
+        text-align: center;
+        font-size: 30px;
+        font-family: 'Times New Roman', serif;
+        background: linear-gradient(135deg, rgb(15, 75, 145), rgb(119, 195, 245));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-top: 0;
+        font-weight: bold;
+    }
+    video {
+        display: block;
+        margin: 0 auto;
+        width: 890px;
+        height: 500px;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        background: rgba(0, 0, 0, 0.85);
+        transition: transform 0.3s ease;
+    }
+        video:hover {
+        transform: scale(1.01);
+    }
+    button {
+        background-color: rgb(20, 144, 226);
+        color: rgb(255, 255, 255);
+        width: 229px;
+        height: 48px;
+        border-radius: 17px;
+        border: none;
+        margin-bottom: 15px;
+        margin-top: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 49px;
+        margin-right: 49px;
+        box-shadow: 1px 4px 12px rgba(48, 164, 231, 0.4);
+        cursor: pointer;
+        transition: all 0.25s ease-in-out;
+    }
+    button:hover {
+        background-color: rgb(15, 118, 190);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(15, 118, 190, 0.4);
+    }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrWHnWXNOWMbloTmrYXZg10" crossorigin="anonymous">
+    </head>
+    <body>
+    <center>
+        <h2>Vidio Testing Jaringan Routing</h2>
+        <p><b>OCEANO</b> Group</p>
+        <p></p>
+    </center>
+    <video controls="controls">
+        <source src="videosimulasi (1) (1).mp4" type="video/mp4">
+        <br>
+    </video>
+    <div class="button">
+        <center>
+        <a href="halaman.html" style="text-decoration: none;"><button>Group</button></a>
+        <a href="main.html" style="text-decoration: none;"><button>Main</button></a>
+        <a href="index.html" style="text-decoration: none;"><button>Keluar</button></a>
+        </center>
+    </div>
+</body>
 </html>
